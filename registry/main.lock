@@ -379,6 +379,10 @@ name = "bencher"
 category = "general"
 
 [[names]]
+name = "bevy_reflect"
+category = "general"
+
+[[names]]
 name = "bigdecimal"
 category = "general"
 
@@ -479,6 +483,10 @@ name = "bstr"
 category = "general"
 
 [[names]]
+name = "build-context"
+category = "general"
+
+[[names]]
 name = "bumpalo"
 category = "general"
 
@@ -499,7 +507,15 @@ name = "bytemuck"
 category = "general"
 
 [[names]]
+name = "bytemuck_derive"
+category = "general"
+
+[[names]]
 name = "byteorder"
+category = "general"
+
+[[names]]
+name = "byteorder-lite"
 category = "general"
 
 [[names]]
@@ -524,6 +540,10 @@ category = "general"
 
 [[names]]
 name = "cast"
+category = "general"
+
+[[names]]
+name = "castaway"
 category = "general"
 
 [[names]]
@@ -631,6 +651,10 @@ name = "color-print"
 category = "general"
 
 [[names]]
+name = "color_quant"
+category = "general"
+
+[[names]]
 name = "colorchoice"
 category = "general"
 
@@ -640,6 +664,10 @@ category = "general"
 
 [[names]]
 name = "combine"
+category = "general"
+
+[[names]]
+name = "compact_str"
 category = "general"
 
 [[names]]
@@ -683,6 +711,10 @@ name = "const-random"
 category = "general"
 
 [[names]]
+name = "const-random-macro"
+category = "general"
+
+[[names]]
 name = "const-str"
 category = "general"
 
@@ -716,6 +748,10 @@ category = "general"
 
 [[names]]
 name = "cookie_store"
+category = "general"
+
+[[names]]
+name = "core-error"
 category = "general"
 
 [[names]]
@@ -836,6 +872,10 @@ category = "general"
 
 [[names]]
 name = "date_header"
+category = "general"
+
+[[names]]
+name = "dav1d"
 category = "general"
 
 [[names]]
@@ -1079,11 +1119,47 @@ name = "eventsource-stream"
 category = "sse"
 
 [[names]]
+name = "evm"
+category = "ethereum"
+
+[[names]]
+name = "evm-core"
+category = "ethereum"
+
+[[names]]
+name = "evm-gasometer"
+category = "ethereum"
+
+[[names]]
+name = "evm-interpreter"
+category = "ethereum"
+
+[[names]]
+name = "evm-legacy"
+category = "ethereum"
+
+[[names]]
+name = "evm-mainnet"
+category = "ethereum"
+
+[[names]]
+name = "evm-precompile"
+category = "ethereum"
+
+[[names]]
+name = "evm-runtime"
+category = "ethereum"
+
+[[names]]
 name = "exhaustigen"
 category = "general"
 
 [[names]]
 name = "expect-test"
+category = "general"
+
+[[names]]
+name = "exr"
 category = "general"
 
 [[names]]
@@ -1132,6 +1208,10 @@ category = "general"
 
 [[names]]
 name = "fastrlp-derive"
+category = "general"
+
+[[names]]
+name = "fdeflate"
 category = "general"
 
 [[names]]
@@ -1296,6 +1376,10 @@ category = "general"
 
 [[names]]
 name = "getrandom"
+category = "general"
+
+[[names]]
+name = "gif"
 category = "general"
 
 [[names]]
@@ -1520,6 +1604,10 @@ category = "general"
 
 [[names]]
 name = "image"
+category = "general"
+
+[[names]]
+name = "image-webp"
 category = "general"
 
 [[names]]
@@ -1867,6 +1955,10 @@ name = "maplit"
 category = "general"
 
 [[names]]
+name = "markup"
+category = "general"
+
+[[names]]
 name = "markup5ever"
 category = "general"
 
@@ -2023,6 +2115,14 @@ name = "mockall"
 category = "general"
 
 [[names]]
+name = "moxcms"
+category = "general"
+
+[[names]]
+name = "mp4parse"
+category = "general"
+
+[[names]]
 name = "multer"
 category = "general"
 
@@ -2044,6 +2144,10 @@ category = "general"
 
 [[names]]
 name = "no-panic"
+category = "general"
+
+[[names]]
+name = "no-std-compat"
 category = "general"
 
 [[names]]
@@ -2363,6 +2467,10 @@ name = "pnet_datalink"
 category = "general"
 
 [[names]]
+name = "png"
+category = "general"
+
+[[names]]
 name = "polling"
 category = "general"
 
@@ -2495,11 +2603,19 @@ name = "pure-rust-locales"
 category = "general"
 
 [[names]]
+name = "pxfm"
+category = "general"
+
+[[names]]
 name = "pyo3"
 category = "general"
 
 [[names]]
 name = "qlog"
+category = "general"
+
+[[names]]
+name = "qoi"
 category = "general"
 
 [[names]]
@@ -2580,6 +2696,10 @@ category = "general"
 
 [[names]]
 name = "rapidhash"
+category = "general"
+
+[[names]]
+name = "ravif"
 category = "general"
 
 [[names]]
@@ -2668,6 +2788,18 @@ category = "general"
 
 [[names]]
 name = "rfc6979"
+category = "general"
+
+[[names]]
+name = "rgb"
+category = "general"
+
+[[names]]
+name = "rhai"
+category = "general"
+
+[[names]]
+name = "rhai_codegen"
 category = "general"
 
 [[names]]
@@ -2888,6 +3020,10 @@ category = "general"
 
 [[names]]
 name = "rusty-fork"
+category = "general"
+
+[[names]]
+name = "rustyline"
 category = "general"
 
 [[names]]
@@ -3155,6 +3291,10 @@ name = "smallvec"
 category = "general"
 
 [[names]]
+name = "smartstring"
+category = "general"
+
+[[names]]
 name = "smol"
 category = "general"
 
@@ -3192,6 +3332,10 @@ category = "general"
 
 [[names]]
 name = "spmc"
+category = "general"
+
+[[names]]
+name = "sptr"
 category = "general"
 
 [[names]]
@@ -3351,6 +3495,10 @@ name = "tester"
 category = "general"
 
 [[names]]
+name = "thin-vec"
+category = "general"
+
+[[names]]
 name = "thiserror"
 category = "general"
 
@@ -3360,6 +3508,10 @@ category = "general"
 
 [[names]]
 name = "thread_local"
+category = "general"
+
+[[names]]
+name = "tiff"
 category = "general"
 
 [[names]]
@@ -3703,6 +3855,10 @@ name = "utf8parse"
 category = "general"
 
 [[names]]
+name = "utoipa"
+category = "general"
+
+[[names]]
 name = "uuid"
 category = "general"
 
@@ -3867,11 +4023,19 @@ name = "web_atoms"
 category = "general"
 
 [[names]]
+name = "webp"
+category = "general"
+
+[[names]]
 name = "webpki-root-certs"
 category = "general"
 
 [[names]]
 name = "webpki-roots"
+category = "general"
+
+[[names]]
+name = "weezl"
 category = "general"
 
 [[names]]
@@ -4132,6 +4296,14 @@ category = "general"
 
 [[names]]
 name = "zstd-safe"
+category = "general"
+
+[[names]]
+name = "zune-core"
+category = "general"
+
+[[names]]
+name = "zune-jpeg"
 category = "general"
 
 [[packages]]
@@ -5277,6 +5449,19 @@ admitted-at = "2025-06-03T06:59:49Z"
 kind = "crates-io"
 
 [[packages]]
+name = "bytemuck"
+version = "1.25.2"
+state = "active"
+crate-sha256 = "95832e849adfb21180ccb6826a99da14e5d266ae5c2e668e1602cf234f153797"
+source-row-sha256 = "bafb6d2940e7f7840d9c609e627ba8612c49dd8a3869bd41eafab34a6f6698e3"
+index-row-sha256 = "837dc81f6dc8a84627d91437e4a0825ea091da30eea6151caddea2d75e9748da"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2026-07-19T19:36:16Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
 name = "byteorder"
 version = "1.5.0"
 state = "active"
@@ -5284,6 +5469,19 @@ crate-sha256 = "1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b
 source-row-sha256 = "c2386b6b339a8aadbe0fc91a584dbde77d0b9d1621f3ff2af979562017db0a7f"
 index-row-sha256 = "240c006bc2c765ed54bb895744b4e5a84500614c8c2aa6fe7e005cbef73cfb4f"
 admitted-at = "2023-10-06T00:45:57Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "byteorder-lite"
+version = "0.1.0"
+state = "active"
+crate-sha256 = "8f1fe948ff07f4bd06c30984e69f5b4899c516a3ef74f34df92a2df2ab535495"
+source-row-sha256 = "4d420d3c0e1b0614cccc4446ddaf25a85400f4c13a66c3b54aad241dbe4eb872"
+index-row-sha256 = "f4bb0108e2525841e0aade863e214087230d731a59266cf4724c53b89877ffc0"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2024-04-07T19:09:06Z"
 
 [packages.source]
 kind = "crates-io"
@@ -5333,6 +5531,19 @@ source-row-sha256 = "476b67290fa543483248964f5cde98da8bb69d71c3915876db1e8f2d8b5
 index-row-sha256 = "9a3b19045ff8de816e3e1d86127ba5269c1852c7e61122d8001110bb605e3e3c"
 admission-sha256 = "924cfd86f3df80064ff91ceea9418b5e1b931e57b0d71725500ec7ca6bd946d0"
 admitted-at = "2021-09-04T11:07:33Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "castaway"
+version = "0.2.4"
+state = "active"
+crate-sha256 = "dec551ab6e7578819132c713a93c022a05d60159dc86e7a7050223577484c55a"
+source-row-sha256 = "4895975658f6d845dc84fb3ede0a8ea522bf8998429b81260a1dd507ce73a58a"
+index-row-sha256 = "76e5ea000f93bdc768e625f5c664907b2e93739a015fde4e9f0d750aff0db5ab"
+admission-sha256 = "dea4aa5d355537fc714e72495a1383ddb006e1c7ca0dc5f8889dfc35c7064419"
+admitted-at = "2025-07-12T16:49:05Z"
 
 [packages.source]
 kind = "crates-io"
@@ -5653,6 +5864,19 @@ admitted-at = "2026-03-26T17:58:29Z"
 kind = "crates-io"
 
 [[packages]]
+name = "color_quant"
+version = "1.1.0"
+state = "active"
+crate-sha256 = "3d7b894f5411737b7867f4827955924d7c254fc9f4d91a6aad6b097804b1018b"
+source-row-sha256 = "b50c5e8bacaebf7b550cc1b158f17909e0eeb9fe52c03ea4cedbece931a2bb61"
+index-row-sha256 = "1fe518f4767d61e6f990dfe829042311b2d314a1745816880a63cc65fb5d26c4"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2020-10-09T19:17:17Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
 name = "colorchoice"
 version = "1.0.5"
 state = "active"
@@ -5672,6 +5896,19 @@ crate-sha256 = "ba5a308b75df32fe02788e748662718f03fde005016435c444eea572398219fd
 source-row-sha256 = "26614ebf9f7c87092f09e8250e2a515d38693f1a772912a7044e28d32226a33a"
 index-row-sha256 = "6abcc5ecdd96f80d2001bdfadb03e131612dead00044c4d9f1f2481eaf64184d"
 admitted-at = "2024-04-10T09:56:27Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "compact_str"
+version = "0.10.0"
+state = "active"
+crate-sha256 = "79fcda08c33bb58b97008b2cdada6622500e949e060f5913361763121abd2416"
+source-row-sha256 = "848fff3fd8bae3ea93b5a3d644c7d928be72b47623cf64c21c5576f12cc65d12"
+index-row-sha256 = "aba9e6a3ea9dfd9f0865fa7273d5cb2a927455fa658ac460424672c41a47de2d"
+admission-sha256 = "dea4aa5d355537fc714e72495a1383ddb006e1c7ca0dc5f8889dfc35c7064419"
+admitted-at = "2026-07-13T13:10:59Z"
 
 [packages.source]
 kind = "crates-io"
@@ -5732,6 +5969,32 @@ crate-sha256 = "a6ef517f0926dd24a1582492c791b6a4818a4d94e789a334894aa15b0d12f55c
 source-row-sha256 = "764e60cfda999eb0fc824806e2824721488678b9e2a3d012a74aad8d83a73cd3"
 index-row-sha256 = "ae47b5a22922b043fddf28681ee7ac04773a0ffee048fddaf878373f642d0cd8"
 admitted-at = "2026-01-07T23:11:57Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "const-random"
+version = "0.1.18"
+state = "active"
+crate-sha256 = "87e00182fe74b066627d63b85fd550ac2998d4b0bd86bfed477a0ae4c7c71359"
+source-row-sha256 = "291374da92ccfc6eaa4ccc6b2e1d800cda9bb086d94b02a7451898893984dbaa"
+index-row-sha256 = "67cf9eec918de1529ff4dfab9bbca141ea1575be9a7719207c01724f58c19d33"
+admission-sha256 = "dea4aa5d355537fc714e72495a1383ddb006e1c7ca0dc5f8889dfc35c7064419"
+admitted-at = "2024-03-03T23:32:56Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "const-random-macro"
+version = "0.1.16"
+state = "active"
+crate-sha256 = "f9d839f2a20b0aee515dc581a6172f2321f96cab76c1a38a4c584a194955390e"
+source-row-sha256 = "ee383e521fd3e20b80aa907e88c0d3855e6710087c9abfac41b4076b94fa8b59"
+index-row-sha256 = "d18e4948417e3d9a4c5e6a9b0ed87c4e8b9ee2effcb11455e9e272c9439cc545"
+admission-sha256 = "dea4aa5d355537fc714e72495a1383ddb006e1c7ca0dc5f8889dfc35c7064419"
+admitted-at = "2023-10-23T19:07:26Z"
 
 [packages.source]
 kind = "crates-io"
@@ -6581,6 +6844,158 @@ admitted-at = "2022-02-17T19:33:45Z"
 kind = "crates-io"
 
 [[packages]]
+name = "evm"
+version = "1.2.0"
+state = "active"
+crate-sha256 = "78a2c2d6ef8ff07272fc63ee117560724f258b50237bcaad8ba6d5dd347051c3"
+source-row-sha256 = "069dcc97b2aa69b7d38e2b3c0b507063847b5122a176a158f230400328529033"
+index-row-sha256 = "21f55541674a602de83373df7c0717abb4ded8b4f6625f60019dfddbd2729f75"
+admitted-at = "2026-11-27T11:19:54Z"
+
+[packages.source]
+kind = "git-tag"
+git = "https://github.com/rust-ethereum/evm"
+tag = "v1.2.0"
+tag-oid = "8bd736495e9d8dfc97ada4b70f9fa5f34a702a1b"
+commit = "dc1b3c8485333af8ed36d9604a5a04155ddcca91"
+package = "evm"
+path = "."
+cargo-version = "1.95.0"
+
+[[packages]]
+name = "evm-core"
+version = "0.44.0"
+state = "active"
+crate-sha256 = "a397a947c07f3232091131af5f739ec7edb518e07bb421186f761dfc34df74b5"
+source-row-sha256 = "f9c08f0d23cc54979f50959a1a09f8ad5e6af141d28a74fde01b585f4b25fdbd"
+index-row-sha256 = "5977e6af2066c79fdd2012768e27a8665017cbfb68cb3e7266652e2f34c14f11"
+admitted-at = "2026-11-27T11:36:33Z"
+
+[packages.source]
+kind = "git-tag"
+git = "https://github.com/rust-ethereum/evm-legacy"
+tag = "v0.44.0"
+tag-oid = "4fcb54783fac461ba2a13b97bc967413c39d0e8c"
+commit = "380fecba1f4a0194d70fd579b9f2b442cbf2183b"
+package = "evm-core"
+path = "core"
+cargo-version = "1.95.0"
+
+[[packages]]
+name = "evm-gasometer"
+version = "0.44.0"
+state = "active"
+crate-sha256 = "0ba1e98b3d91c6915db223a594d17ede311beeb3226211af341f74476a96f62e"
+source-row-sha256 = "042b27835b7497c5dfe7117f8c126e3b075065811feb22303bbdcf3bc2535480"
+index-row-sha256 = "322e238767dded66856a01965fd36692da60fc944f2a647df384a76f391095e8"
+admitted-at = "2026-11-27T11:36:33Z"
+
+[packages.source]
+kind = "git-tag"
+git = "https://github.com/rust-ethereum/evm-legacy"
+tag = "v0.44.0"
+tag-oid = "4fcb54783fac461ba2a13b97bc967413c39d0e8c"
+commit = "380fecba1f4a0194d70fd579b9f2b442cbf2183b"
+package = "evm-gasometer"
+path = "gasometer"
+cargo-version = "1.95.0"
+
+[[packages]]
+name = "evm-interpreter"
+version = "1.2.0"
+state = "active"
+crate-sha256 = "5500d599fd1724e34f0301dfbedce2ffadf272ccc147055754d6c1b54ce4a1e7"
+source-row-sha256 = "6d98dfb91cd89a93a9dc01871f804329d902843a9db455978c88da91a2286a19"
+index-row-sha256 = "9e08e171b303e44ec8c1dc0f5de121eb452ae22caa821e2a68eb510e9c47f9b5"
+admitted-at = "2026-11-27T11:19:54Z"
+
+[packages.source]
+kind = "git-tag"
+git = "https://github.com/rust-ethereum/evm"
+tag = "v1.2.0"
+tag-oid = "8bd736495e9d8dfc97ada4b70f9fa5f34a702a1b"
+commit = "dc1b3c8485333af8ed36d9604a5a04155ddcca91"
+package = "evm-interpreter"
+path = "interpreter"
+cargo-version = "1.95.0"
+
+[[packages]]
+name = "evm-legacy"
+version = "0.44.0"
+state = "active"
+crate-sha256 = "0932d142982e975e914ead93c7800b7e9b3853227c22d4d5d8d07dad181c1711"
+source-row-sha256 = "98e6921de040170d1fc6c632ac9d7c3a355d0db6092a36654139a56fb8ac7c95"
+index-row-sha256 = "5518acba2b22adde38ea9263b1250953a84ba5aa6f843045dc1e484dc642621a"
+admitted-at = "2026-11-27T11:36:33Z"
+
+[packages.source]
+kind = "git-tag"
+git = "https://github.com/rust-ethereum/evm-legacy"
+tag = "v0.44.0"
+tag-oid = "4fcb54783fac461ba2a13b97bc967413c39d0e8c"
+commit = "380fecba1f4a0194d70fd579b9f2b442cbf2183b"
+package = "evm-legacy"
+path = "."
+cargo-version = "1.95.0"
+
+[[packages]]
+name = "evm-mainnet"
+version = "1.2.0"
+state = "active"
+crate-sha256 = "3d94d0a184a82464a10fe33c54f7362f4f2e2d6b5577c86bb3cb539ad5bba2bf"
+source-row-sha256 = "bbd5603f865779814fe9c2c1dfec817988f2e7c641c838eb24ee054fcdd1dccd"
+index-row-sha256 = "997f403af26dc4923159ebd0e17319d5821ed9c878be65aac01aa1c736d0e887"
+admitted-at = "2026-11-27T11:19:54Z"
+
+[packages.source]
+kind = "git-tag"
+git = "https://github.com/rust-ethereum/evm"
+tag = "v1.2.0"
+tag-oid = "8bd736495e9d8dfc97ada4b70f9fa5f34a702a1b"
+commit = "dc1b3c8485333af8ed36d9604a5a04155ddcca91"
+package = "evm-mainnet"
+path = "mainnet"
+cargo-version = "1.95.0"
+
+[[packages]]
+name = "evm-precompile"
+version = "1.2.0"
+state = "active"
+crate-sha256 = "00d69f7f97e5e321453c6da4147749cccbae45de2b782abdd96c9bc3889b9c88"
+source-row-sha256 = "edcee7674fb59811d1e8fbf618e4b1883ea18fcee047d72afc47dfb077b89f83"
+index-row-sha256 = "147139cad682dcd3610bb46b9a8e1eec1682589d76c99b40d6c593b63666bb15"
+admitted-at = "2026-11-27T11:19:54Z"
+
+[packages.source]
+kind = "git-tag"
+git = "https://github.com/rust-ethereum/evm"
+tag = "v1.2.0"
+tag-oid = "8bd736495e9d8dfc97ada4b70f9fa5f34a702a1b"
+commit = "dc1b3c8485333af8ed36d9604a5a04155ddcca91"
+package = "evm-precompile"
+path = "precompile"
+cargo-version = "1.95.0"
+
+[[packages]]
+name = "evm-runtime"
+version = "0.44.0"
+state = "active"
+crate-sha256 = "0e1a8ba33fc45905993b09c38d9675d72075da0b48ff98afafb4999c6f35cb4d"
+source-row-sha256 = "cd3322567adf76e23f537bf0077d32cdf1ba45d695ef0fae803ecb2438ec591f"
+index-row-sha256 = "0e5e9643f24f92ae3ab5c9f04cd786fcad402aff026880b8700f787ce0b3ac9d"
+admitted-at = "2026-11-27T11:36:33Z"
+
+[packages.source]
+kind = "git-tag"
+git = "https://github.com/rust-ethereum/evm-legacy"
+tag = "v0.44.0"
+tag-oid = "4fcb54783fac461ba2a13b97bc967413c39d0e8c"
+commit = "380fecba1f4a0194d70fd579b9f2b442cbf2183b"
+package = "evm-runtime"
+path = "runtime"
+cargo-version = "1.95.0"
+
+[[packages]]
 name = "eyeball"
 version = "0.8.8"
 state = "active"
@@ -6698,6 +7113,19 @@ source-row-sha256 = "38e05812d4265de304bc1d0d77fb4a3872ac1a1ee944324a416de1000f4
 index-row-sha256 = "b064c19a0fcc9c99833c09502db1a63f4d35ab83177715e751deb5b57693b67d"
 admission-sha256 = "1a9001c3a07720f288de0726c10a433d32c58fe88bc870866b8e8c4941cc4531"
 admitted-at = "2024-09-17T09:56:14Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "fdeflate"
+version = "0.3.7"
+state = "active"
+crate-sha256 = "1e6853b52649d4ac5c0bd02320cddc5ba956bdb407c4b75a2c6b75bf51500f8c"
+source-row-sha256 = "26312ded42f253b3adba9e9aed5b80e6beb8b907f7404608524dbf723426db02"
+index-row-sha256 = "575135130a244ded39375a954f05a77326586dfd6a1b38dbdcacbcf168c89033"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2024-12-06T03:16:12Z"
 
 [packages.source]
 kind = "crates-io"
@@ -7204,6 +7632,19 @@ crate-sha256 = "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099
 source-row-sha256 = "e773721a76e0fda65c6617e1e91579d18cec4a8f02e384cd8720b13314685f0e"
 index-row-sha256 = "712cbaf0f80f605ec11335fa1fe21ed58f0909bb41b6f29868f88c5aa7f4af82"
 admitted-at = "2026-06-17T18:01:59Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "gif"
+version = "0.14.2"
+state = "active"
+crate-sha256 = "ee8cfcc411d9adbbaba82fb72661cc1bcca13e8bba98b364e62b2dba8f960159"
+source-row-sha256 = "838031ba44af62013d31f484eb7637397b5d421fc8390e9e4a46ec4552c53406"
+index-row-sha256 = "421b9da7096cc91835cd14ba8b8c86be5eddb6754b6625d94932e3f2a6a1e3f7"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2026-04-09T19:00:07Z"
 
 [packages.source]
 kind = "crates-io"
@@ -7943,6 +8384,32 @@ crate-sha256 = "cb68373c0d6620ef8105e855e7745e18b0d00d3bdb07fb532e434244cdb9a714
 source-row-sha256 = "2b2e516e816547ffde9b0bc2dc676b498ae5663173980587119e1f8b087977df"
 index-row-sha256 = "cf99b3ede66047a0ea2d89c13b618eab8081c86caf319c098edaa5ce56d8c605"
 admitted-at = "2026-04-27T17:45:54Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "image"
+version = "0.25.10"
+state = "active"
+crate-sha256 = "85ab80394333c02fe689eaf900ab500fbd0c2213da414687ebf995a65d5a6104"
+source-row-sha256 = "99b42db8fb995bd1258eb782a0672b1162e62e79e188bc9c94a67b1e39226c75"
+index-row-sha256 = "bbb168afc7d4218c83d33ac38030f831b13fe4f824fc0765fb89bf3ae5a6dfe3"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2026-03-10T16:29:18Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "image-webp"
+version = "0.2.4"
+state = "active"
+crate-sha256 = "525e9ff3e1a4be2fbea1fdf0e98686a6d98b4d8f937e1bf7402245af1909e8c3"
+source-row-sha256 = "3d1533b6dd8dbaf63f04f7a619a4f4a799df01f5295d0ae0f654c7d85f47d5b6"
+index-row-sha256 = "9814b04782abd49272bb240600bc0abed17a9b72154b7b8c73c4ac0b3a560ef0"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2025-08-27T01:41:15Z"
 
 [packages.source]
 kind = "crates-io"
@@ -9113,6 +9580,19 @@ admitted-at = "2026-07-13T15:39:09Z"
 kind = "crates-io"
 
 [[packages]]
+name = "moxcms"
+version = "0.8.1"
+state = "active"
+crate-sha256 = "bb85c154ba489f01b25c0d36ae69a87e4a1c73a72631fc6c0eb6dde34a73e44b"
+source-row-sha256 = "0f04a95902444f56fef7cd0d9b1dbcc0cbd661e62f6f99bde61c9714adc5c8ba"
+index-row-sha256 = "dbef5b9d310167e6eef84c402eaac3c910af0cc226990f182d7a90931cd77fad"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2026-03-07T15:47:14Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
 name = "new_debug_unreachable"
 version = "1.0.6"
 state = "active"
@@ -9899,6 +10379,19 @@ admitted-at = "2024-09-08T14:47:23Z"
 kind = "crates-io"
 
 [[packages]]
+name = "png"
+version = "0.18.1"
+state = "active"
+crate-sha256 = "60769b8b31b2a9f263dae2776c37b1b28ae246943cf719eb6946a1db05128a61"
+source-row-sha256 = "b0736b1a40701d93fc1d5218c6d9dbdf7715e4aafee1f8b2f77a3c2078de925c"
+index-row-sha256 = "5903b7279a7457fb1c1b2b5f76902f4af651dce78f5e102c85a5c7a17554a530"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2026-02-14T16:24:10Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
 name = "polling"
 version = "3.11.0"
 state = "active"
@@ -9918,6 +10411,19 @@ crate-sha256 = "8159bd90725d2df49889a078b54f4f79e87f1f8a8444194cdca81d38f5393abf
 source-row-sha256 = "ee44e2ec482a283ece130fa67368078336509f683181b6629da9bee6ed77879b"
 index-row-sha256 = "abc30d65e4c7d8b16aedc1751968548071de4743edb133ded0a5cc8595cf4fd1"
 admitted-at = "2022-07-31T18:21:15Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "portable-atomic"
+version = "1.13.1"
+state = "active"
+crate-sha256 = "c33a9471896f1c69cecef8d20cbe2f7accd12527ce60845ff44c153bb2a21b49"
+source-row-sha256 = "3a5743a6ada29077930f9971c1b0d94871cc0ac4f7d855d4314b8bcb891eec72"
+index-row-sha256 = "58516fd6273dc3f2501ffe688865bd3282e689a52b19665a46b605835f8bde77"
+admission-sha256 = "dea4aa5d355537fc714e72495a1383ddb006e1c7ca0dc5f8889dfc35c7064419"
+admitted-at = "2026-01-31T15:53:52Z"
 
 [packages.source]
 kind = "crates-io"
@@ -10186,6 +10692,32 @@ crate-sha256 = "007d8adb5ddab6f8e3f491ac63566a7d5002cc7ed73901f72057943fa71ae1ae
 source-row-sha256 = "1ac4a09fdd3ba6ca910bde9cb9f15c7869b38f47b1347867378bb8d752836e06"
 index-row-sha256 = "822f9c513873daebbb1ec322ad769ba09a2f5527a457a86ffa0b5df00a108141"
 admitted-at = "2024-05-15T17:28:34Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "pxfm"
+version = "0.1.30"
+state = "active"
+crate-sha256 = "d55d956fa96f5ec02be2e13af0e20391a5aa83d6a074e3ad368959d0fab299ea"
+source-row-sha256 = "7a4be2bc8bf9a87c10fbc36f58952c485d736da0ba25ae8369aa804ed4e9241d"
+index-row-sha256 = "b57b0739233c823ea658982e43fcd05755d90b6eed99982ecf1abdcfe22914de"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2026-07-06T06:43:55Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "quick-error"
+version = "2.0.1"
+state = "active"
+crate-sha256 = "a993555f31e5a609f617c12db6250dedcac1b0a85076912c436e6fc9b2c8e6a3"
+source-row-sha256 = "4483b8bd19e0b2955a6f71649c3358615e1372e1dae7cbe898e08796a92496b0"
+index-row-sha256 = "e212440473153baebaa84baf4009692286a1124138a3a0aa1cf9caf483bea078"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2021-05-07T12:10:10Z"
 
 [packages.source]
 kind = "crates-io"
@@ -10742,6 +11274,32 @@ crate-sha256 = "f8dd2a808d456c4a54e300a23e9f5a67e122c3024119acbfd73e3bf664491cb2
 source-row-sha256 = "77518f729291c25e833810e2e3810c2ccd226329fa49578a13cf801d8a870520"
 index-row-sha256 = "fa8fcbe009e5005daba8f4c9e7e8c807ff2a1ebceb39eb0da6bbe4086676cfe6"
 admitted-at = "2023-02-28T20:35:07Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "rhai"
+version = "1.26.1"
+state = "active"
+crate-sha256 = "0334639972c0ea5a3fd366aa36116754a11431b619fec3ed559b3f73bcbcebf5"
+source-row-sha256 = "bee5caa1368ef88f9132b11c692136da731beeef99db56913bbf1ba02deeb093"
+index-row-sha256 = "05ef4ba8c8fb6b5bf894ca4d0b0dc020c75b38b8b784231249ed6ee295bffffd"
+admission-sha256 = "dea4aa5d355537fc714e72495a1383ddb006e1c7ca0dc5f8889dfc35c7064419"
+admitted-at = "2026-09-10T01:36:21Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "rhai_codegen"
+version = "3.2.0"
+state = "active"
+crate-sha256 = "3cd3a7535e50bf36857e7be7bec276d334e8c2dfa469c2201226fd01638ea5ca"
+source-row-sha256 = "9d25a8ca237de48afd2362c8decaff4f338d27ade4ded1e295aa28cabb8a79ea"
+index-row-sha256 = "2b67679866af6527bc516ac76d165c701ea3295e4120fb83f5f07c55c525d647"
+admission-sha256 = "dea4aa5d355537fc714e72495a1383ddb006e1c7ca0dc5f8889dfc35c7064419"
+admitted-at = "2026-05-24T09:06:02Z"
 
 [packages.source]
 kind = "crates-io"
@@ -11949,6 +12507,19 @@ admitted-at = "2026-06-11T20:52:32Z"
 kind = "crates-io"
 
 [[packages]]
+name = "smartstring"
+version = "1.0.1"
+state = "active"
+crate-sha256 = "3fb72c633efbaa2dd666986505016c32c3044395ceaf881518399d2f4127ee29"
+source-row-sha256 = "c235e74d3076d7e0231df7a30c92242283e76f2cbde74f3200e33a00c1a6167f"
+index-row-sha256 = "1e061dbef33eb38fc8ccbc9a93c3533bf617ec4eeaf51bff01f93dc46a1f5fee"
+admission-sha256 = "dea4aa5d355537fc714e72495a1383ddb006e1c7ca0dc5f8889dfc35c7064419"
+admitted-at = "2022-03-24T18:30:52Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
 name = "socket2"
 version = "0.6.3"
 state = "active"
@@ -12262,6 +12833,19 @@ crate-sha256 = "5fed54709c5b3a53d09bb1c113ea4f5ceafd1e772ddcb0030a82e1d56c087b08
 source-row-sha256 = "852350a60871a0fd943a9625245bc6b8b20a29720e9fc5491ab68b2bab13fd19"
 index-row-sha256 = "5014d37da60430290e87c3dc16a7b8ba968e161d235031d5030f6068337c30a9"
 admitted-at = "2026-07-06T14:29:34Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "thin-vec"
+version = "0.2.21"
+state = "active"
+crate-sha256 = "d6a4b9ba8738cb4a4f399d37e266becfd475e75eb73425b87a05a2f2039ba63e"
+source-row-sha256 = "91457dd2a3b91b1a6942eab4f51af329773e0d57268a02d7df755ff9c74be6c7"
+index-row-sha256 = "ff0c6db02f63a876707e9a6b1cb1ae50aa1a2c5e38086239a377705630193bc1"
+admission-sha256 = "dea4aa5d355537fc714e72495a1383ddb006e1c7ca0dc5f8889dfc35c7064419"
+admitted-at = "2026-10-07T22:46:15Z"
 
 [packages.source]
 kind = "crates-io"
@@ -13595,6 +14179,19 @@ admitted-at = "2026-07-18T09:30:44Z"
 kind = "crates-io"
 
 [[packages]]
+name = "weezl"
+version = "0.1.12"
+state = "active"
+crate-sha256 = "a28ac98ddc8b9274cb41bb4d9d4d5c425b6020c50c46f25559911905610b4a88"
+source-row-sha256 = "932b6f02064f5b3e06fb8b132ef463b9f4c0ed37a0b3f301dd54ee08dcd587e8"
+index-row-sha256 = "00ebc77830510ed0460301741e794330c011bd95120c0b54b160e52c06f6fab2"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2025-11-11T20:13:29Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
 name = "wildmatch"
 version = "2.6.1"
 state = "active"
@@ -14612,6 +15209,32 @@ crate-sha256 = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b
 source-row-sha256 = "b8529d184ee036ff25309d3183e247963d0c5bdb754d30767109d7711fd0ef94"
 index-row-sha256 = "f761eabd5ca38e3cdf1e57a2c5114e3bae8a2f71f8860861cc0474d97eecb35a"
 admitted-at = "2026-07-13T12:58:53Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "zune-core"
+version = "0.5.3"
+state = "active"
+crate-sha256 = "d56377fd46368984a170bc5aac5567e52ca5da874caa60bea39fcbca78fb658b"
+source-row-sha256 = "53f872010ff00cd2028512c3799d0ba804f4a70637e3a870ed38cd365f1e963e"
+index-row-sha256 = "30605d3153e509ca621182d3bf04c2deef77fc06836f3b600a163883b018be84"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2026-08-07T20:55:44Z"
+
+[packages.source]
+kind = "crates-io"
+
+[[packages]]
+name = "zune-jpeg"
+version = "0.5.15"
+state = "active"
+crate-sha256 = "27bc9d5b815bc103f142aa054f561d9187d191692ec7c2d1e2b4737f8dbd7296"
+source-row-sha256 = "2192b9c9c9012b197c008269950d614e823f98a83439324b178264774337905c"
+index-row-sha256 = "b0566b17865bb1c783162aec47314095d9350a41c1b4a5803b30806f685dbae2"
+admission-sha256 = "c032a892cbbecb4e0c4492a51deb2d6db985576292ceda02d34c6f3c8849ed0a"
+admitted-at = "2026-03-26T21:57:53Z"
 
 [packages.source]
 kind = "crates-io"

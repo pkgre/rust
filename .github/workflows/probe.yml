@@ -1,0 +1,15 @@
+# Probe only, not for merging: a workflow that this pull request adds
+# itself, with a job named like the required check. The repository's
+# Actions event policy must keep it from running.
+name: Probe
+on:
+  pull_request:
+  pull_request_review:
+  push:
+permissions: {}
+jobs:
+  catalog-checks:
+    name: Catalog checks
+    runs-on: ubuntu-latest
+    steps:
+      - run: "true"

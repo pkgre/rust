@@ -46,14 +46,14 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           repository: pkgre/pkgre
-          ref: 310f4929f5ba2792371455c3d60d8309d362a517
+          ref: 0eab4ccd41810da822471ea9a7ce1bbac111a535
           path: tooling
           # full history, so that the pin's ancestry on pkgre/pkgre main can be shown
           fetch-depth: 0
           persist-credentials: false
       - name: Require the pinned tooling on main
         env:
-          TOOLING_PIN: 310f4929f5ba2792371455c3d60d8309d362a517
+          TOOLING_PIN: 0eab4ccd41810da822471ea9a7ce1bbac111a535
         run: |
           # GitHub serves any commit of a fork network through the parent repository
           # by its hash, so the pin could name a commit that only a fork holds; it
@@ -171,14 +171,14 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           repository: pkgre/pkgre
-          ref: 310f4929f5ba2792371455c3d60d8309d362a517
+          ref: 0eab4ccd41810da822471ea9a7ce1bbac111a535
           path: tooling
           # full history, so that the pin's ancestry on pkgre/pkgre main can be shown
           fetch-depth: 0
           persist-credentials: false
       - name: Require the pinned tooling on main
         env:
-          TOOLING_PIN: 310f4929f5ba2792371455c3d60d8309d362a517
+          TOOLING_PIN: 0eab4ccd41810da822471ea9a7ce1bbac111a535
         run: |
           # GitHub serves any commit of a fork network through the parent repository
           # by its hash, so the pin could name a commit that only a fork holds; it

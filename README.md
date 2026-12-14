@@ -10,7 +10,7 @@ Public declarative curated Cargo sparse registry served at [rust.pkg.re](https:/
 
 Cargo aliases are consumer-local; `main` is the catalog/index identity. Schema 5 remains multi-registry capable:an additional catalog registry such as `staging` renders below `https://rust.pkg.re/r/staging/`, receives its own categories/lock/routes, and does not move existing `main` identities. The serving gate `check-transition` rejects a candidate that adds or removes a registry, so a new alias needs a fresh accepted baseline before the service publishes it.
 
-Cargo exposes one `dl` URL per registry. `main` declares `audience = "public"` and `delivery = "retained"`:every `.crate` archive of an active identity, crates.io mirrors and Git tags alike, is committed once as `registry/objects/crates/<sha256>.crate`. Generated `registry/downloads.json` binds every `(registry,name,version,sha256)` identity to its retained archive. The serving origin `pkgre-rust-serve` answers from a validated in-memory projection of an accepted commit of this repository:the `/v1` route redirects to or serves the content-addressed body. It publishes a new commit of `main` only when `check-transition` accepts it as a successor of the last accepted commit, and otherwise keeps serving the last accepted snapshot.
+Cargo exposes one `dl` URL per registry. `main` declares `audience = "public"` and `delivery = "retained"`:every `.crate` archive of a retained identity, crates.io mirrors and Git tags alike, active or removed, is committed once as `registry/objects/crates/<sha256>.crate`. Generated `registry/downloads.json` binds every `(registry,name,version,sha256)` identity to its retained archive. The serving origin `pkgre-rust-serve` answers from a validated in-memory projection of an accepted commit of this repository:the `/v1` route redirects to or serves the content-addressed body. It publishes a new commit of `main` only when `check-transition` accepts it as a successor of the last accepted commit, and otherwise keeps serving the last accepted snapshot.
 
 ## Categories
 
@@ -41,7 +41,7 @@ CI checks the change the way the serving origin does, from the accepted state, `
 
 Imported packages retain exact crates.io checksums + source rows. Git releases lock tag object + peeled commit + package path + Cargo version, require explicit curated-registry dependency routing, and package twice byte-identically under pinned Cargo.
 
-Removal = retain package key but remove version/tag from the human list → lock transitions `active→removed` irreversibly; source row and route remain; rendered row becomes yanked; an unshared retained archive is deleted and no longer served. Re-adding a removed identity fails closed. The serving gate `check-transition` accepts an `active→removed` change, but the body-delivery snapshot of a removal whose archive was deleted cannot be built, so `check-serve` in CI, with its empty archive store, refuses such a removal. The serving origin refuses it too, unless its own archive store still holds the removed archive, which it then keeps serving.
+Removal = retain package key but remove version/tag from the human list → lock transitions `active→removed` irreversibly; source row, route and retained archive remain; the rendered row becomes yanked and the archive stays downloadable, as a yanked crate does on crates.io. Re-adding a removed identity fails closed. The serving gate `check-transition` accepts an `active→removed` change. With the retained archive present, `check-serve` can build the body-mode snapshot with an empty archive store, and the origin serves the version from the catalog. `lock` and `check` also refuse a removal that strands an active dependent:an active identity one of whose normal or build dependencies, optional and target-specific edges included, matches no active version of the package it names at its routed home while at least one removed version matches. The refusal names each stranded dependent, and removing those dependents too, or adding a version the requirement accepts, repairs it.
 
 Approval means an exact artifact was admitted; not a warranty that package code is benign, correct, or maintained. Builds should remain isolated because approved build scripts/procedural macros execute code.
 
@@ -63,7 +63,7 @@ replace-with = "disabled-crates-io"
 directory = ".cargo/disabled-crates-io"
 ```
 
-Create + commit `.cargo/disabled-crates-io/`. Every manifest dependency should set `registry = "pkgre"`; commit the lockfile; use `cargo build --locked` or `--frozen`. Do not use `source.crates-io.replace-with = "pkgre"`:source replacement is local configuration and Cargo can reinterpret crates.io identities when another user lacks it. Explicit `registry = "pkgre"` records the root sparse source in `Cargo.lock` and fails closed when a clone omits the alias configuration.
+Create the `.cargo/disabled-crates-io/` directory and commit a marker file in it, such as `.cargo/disabled-crates-io/.gitkeep`:Git keeps no empty directory, and Cargo's directory source skips hidden entries. Every manifest dependency should set `registry = "pkgre"`; commit the lockfile; use `cargo build --locked` or `--frozen`. Do not use `source.crates-io.replace-with = "pkgre"`:source replacement is local configuration and Cargo can reinterpret crates.io identities when another user lacks it. Explicit `registry = "pkgre"` records the root sparse source in `Cargo.lock` and fails closed when a clone omits the alias configuration.
 
 ## Repository
 
@@ -75,7 +75,7 @@ Create + commit `.cargo/disabled-crates-io/`. Every manifest dependency should s
 | `registry/downloads.json` | Generated canonical route projection:one checksum-bound route per package identity, to its retained archive |
 | `registry/admissions/<batch>.toml` | Human authority:canonical exact package/version/category requests + optional typed review evidence |
 | `registry/admissions/<batch>.lock` | Generated evidence:policy/API/archive/source facts for the complete batch; every admitted package binds its SHA-256 |
-| `registry/objects/crates/<sha256>.crate` | Exact retained archives of active identities:Git publications and, under `delivery = "retained"`, checksum-verified crates.io mirrors |
+| `registry/objects/crates/<sha256>.crate` | Exact retained archives of active and removed identities:Git publications and, under `delivery = "retained"`, checksum-verified crates.io mirrors |
 | `registry/objects/rows/<sha256>.json` | Exact retained unrouted source rows, including removed identities |
 
 Curator schema/workflow/security documentation:[`pkgre/pkgre`](https://github.com/pkgre/pkgre).
